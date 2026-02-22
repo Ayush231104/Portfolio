@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="JWT">
+  <title>JWT Auth</title>
+  <rect width="48" height="48" rx="8" fill="#000"/>
+  <text x="50%" y="24" text-anchor="middle" font-family="monospace" font-size="9" font-weight="bold" fill="#D63AFF" dy="0">eyJ</text>
+  <line x1="8" y1="26" x2="40" y2="26" stroke="#aaa" stroke-width="0.5" stroke-dasharray="2,2"/>
+  <text x="50%" y="34" text-anchor="middle" font-family="monospace" font-size="9" font-weight="bold" fill="#FB015B" dy="0">•••</text>
+  <text x="24" y="44" text-anchor="middle" font-family="Arial" font-size="6" fill="#888">JSON Web Token</text>
+</svg>
